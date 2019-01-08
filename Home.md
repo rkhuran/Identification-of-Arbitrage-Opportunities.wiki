@@ -5,13 +5,12 @@ Welcome to the Identification-of-Arbitrage-Opportunities wiki!
 (To find Arbitrage Opportunities and to come up with Hedging Strategy)
 
 
-By:- 
-
-                             MUKATNIDHI DHOTRAD                         msdhotra@ncsu.edu
-                                    ROHIT KHURANA                                rkhuran@ncsu.edu
-                           KARTHEEK MANAVARTHI                        kmanava@ncsu.edu
-                                    DEEPAK PUNJABI                                ddpun@ncsu.edu
-                                        TANMAY SAH                                    tsah@ncsu.edu
+Team Name:-
+1. MUKATNIDHI DHOTRAD                         msdhotra@ncsu.edu
+2. ROHIT KHURANA                                rkhuran@ncsu.edu
+3. KARTHEEK MANAVARTHI                        kmanava@ncsu.edu
+4. DEEPAK PUNJABI                                ddpun@ncsu.edu
+5. TANMAY SAH                                    tsah@ncsu.edu
 
 Under the supervision of
 DR. ALEXANDER DESHKOVSKI
